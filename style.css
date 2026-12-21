@@ -95,6 +95,21 @@ a:hover { text-decoration: underline; }
   padding: 96px 0 88px;
   border-bottom: 1px solid #1b2030;
 }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 56px;
+  align-items: center;
+}
+.hero-grid .hero-text { order: 1; }
+.profile-photo { order: 2; margin: 0; justify-self: end; }
+.profile-photo img {
+  display: block; width: 240px; height: auto; aspect-ratio: 3 / 4;
+  object-fit: cover; object-position: center top;
+  border-radius: 10px;
+  border: 1px solid #252b3b;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+}
 .eyebrow {
   color: #8fb0ff; font-size: 13px; font-weight: 600;
   letter-spacing: .12em; text-transform: uppercase; margin: 0 0 16px;
@@ -168,6 +183,10 @@ h3.sub { font-size: 15px; margin: 40px 0 14px; color: var(--muted); letter-spaci
 @media (max-width: 720px) {
   .container { padding: 0 20px; }
   .hero { padding: 64px 0 56px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-grid .hero-text { order: 2; }
+  .profile-photo { order: 1; justify-self: start; }
+  .profile-photo img { width: 180px; }
   .nav-inner { height: auto; padding: 12px 0; flex-direction: column; align-items: flex-start; }
   .nav-links { gap: 14px; font-size: 13px; }
   .section { padding: 56px 0; }
