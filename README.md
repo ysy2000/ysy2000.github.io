@@ -16,6 +16,7 @@ files as they are.
 ├── en/
 │   └── index.html           # English homepage
 ├── style.css                # all styles, with light/dark tokens at the top
+├── LICENSE                  # MIT License (code)
 ├── assets/
 │   └── img/
 │       └── profile.jpg      # profile photo
@@ -67,5 +68,6 @@ git push
 ## Notes
 
 - Personal information on this page is limited to what I chose to publish. Phone numbers are intentionally left out.
-- The site content (text, photo, publication details) belongs to me. The code is my own work, and I haven't
-  added an open-source license to this repository.
+- **Code** (HTML, CSS, and the README) is under the [MIT License](LICENSE).
+- **Content** (text, photo, publication and patent details) is © Suyeon Yoon. It is not covered by the MIT License.
+  Please ask before reusing it.
