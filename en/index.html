@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Suyeon Yoon</title>
   <meta name="author" content="Suyeon Yoon">
-  <meta name="description" content="Suyeon Yoon — AI Engineer. Generative AI, speech recognition, multimodal AI, and time-series forecasting.">
+  <meta name="description" content="Suyeon Yoon — AI Researcher. Generative AI, speech recognition, multimodal AI, and time-series forecasting.">
   <meta name="color-scheme" content="light dark">
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
   <link rel="stylesheet" href="../style.css">
   <link rel="canonical" href="https://ysy2000.github.io/en/">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Suyeon Yoon">
-  <meta property="og:description" content="AI Engineer · Generative AI · Speech · Multimodal">
-  <meta property="og:url" content="https://ysy2000.github.io/en/">
   <link rel="alternate" hreflang="ko" href="https://ysy2000.github.io/">
   <link rel="alternate" hreflang="en" href="https://ysy2000.github.io/en/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Suyeon Yoon">
+  <meta property="og:description" content="AI Researcher · Generative AI · Speech · Multimodal">
+  <meta property="og:url" content="https://ysy2000.github.io/en/">
+  <meta property="og:image" content="https://ysy2000.github.io/assets/img/profile.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,13 +24,14 @@
     "name": "Suyeon Yoon",
     "alternateName": "윤수연",
     "url": "https://ysy2000.github.io/en/",
-    "jobTitle": "AI Engineer",
+    "email": "mailto:suyeonyoon@kaist.ac.kr",
+    "jobTitle": "AI Researcher",
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Inha University" },
     "sameAs": ["https://github.com/ysy2000"]
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <nav class="nav" aria-label="Main">
@@ -37,11 +39,12 @@
       <a class="nav-brand" href="#top">Suyeon Yoon</a>
       <div class="nav-tools">
         <div class="nav-links">
-          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
           <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
           <a href="#awards">Awards</a>
-          <a href="#education">Education</a>
           <a href="#skills">Skills</a>
+          <a href="#languages">Languages</a>
           <a href="#contact">Contact</a>
           <a href="../">한국어</a>
         </div>
@@ -54,26 +57,85 @@
   </nav>
 
   <main id="main">
-    <section id="top" class="hero">
+    <section class="hero">
       <div class="container hero-grid">
         <figure class="profile-photo">
           <img src="../assets/img/profile.jpg" alt="Suyeon Yoon profile photo" width="945" height="1260" loading="eager">
         </figure>
         <div class="hero-text">
-        <p class="eyebrow">AI Engineer · Generative AI · Speech · Multimodal</p>
-        <h1>Suyeon Yoon <span class="hero-en">윤수연</span></h1>
-        <p class="lead">
-          An AI engineer who designs and ships generative AI services, and solves real-world data problems with models, from speech recognition to time-series forecasting.
-        </p>
-        <div class="hero-links">
-          <a class="btn" href="mailto:suyeonyoon2@gmail.com">Email me</a>
-          <a class="btn btn-ghost" href="https://github.com/ysy2000" target="_blank" rel="noopener">GitHub</a>
-        </div>
+          <p class="eyebrow">AI Researcher · Generative Models · Speech · Time-series</p>
+          <h1>Suyeon Yoon <span class="hero-en">윤수연</span></h1>
+          <p class="lead">
+            I research generative AI and multimodal models, centered on audio, speech, and time-series data, and I care about bringing research results into real services and industrial settings.
+          </p>
+          <div class="hero-links">
+            <a class="btn btn-ghost" href="https://github.com/ysy2000" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="experience" class="section">
+    <section id="research" class="section">
+      <div class="container">
+        <h2>Research Interests</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Speech &amp; Audio</h3>
+            <p>Low-resource speech recognition, speech emotion recognition, and speech processing adapted to age and disability-related speech characteristics</p>
+          </article>
+          <article class="card">
+            <h3>Generative &amp; Multimodal AI</h3>
+            <p>Music and speech generation models, multimodal generation linking text, audio, and 3D, and interactive content</p>
+          </article>
+          <article class="card">
+            <h3>Time-series &amp; Industrial AI</h3>
+            <p>Time-series forecasting and vibration-signal analysis for equipment fault diagnosis and demand prediction</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2>Education</h2>
+        <article class="item">
+          <header>
+            <h3>Inha University <span class="role">B.S., Electronic Engineering</span></h3>
+            <p class="meta">Mar 2019 – Feb 2022 · GPA 4.1/4.5 (early graduate, 1 year ahead, for academic excellence)</p>
+          </header>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section">
+      <div class="container">
+        <h2>Selected Publications</h2>
+        <ol class="pubs">
+          <li><span class="pub-date">2026.11</span> <strong>[대한기계학회]</strong> Bearing fault vibration analysis using a speech pre-trained model — Suyeon Yoon, Mingyu Lee, Ikjin Lee</li>
+          <li><span class="pub-date">2025.01</span> <strong>[NVIDIA GTC]</strong> Interactive Music with Multimodal Gen AI: Integrating Stories, Music, and Virtual Spaces — Suyeon Yoon, Kyungtae Kim</li>
+          <li><span class="pub-date">2023.07</span> <strong>[HCII]</strong> SpeechBalloon: A New Approach of Providing User Interface for Real-Time Generation of Meeting Notes — Donghyun Kim, Suyeon Yoon, Jiyoung Seo, Seunghoon Jung, Bowon Lee</li>
+          <li><span class="pub-date">2022.08</span> <strong>[INTERSPEECH 2022 YFRSW]</strong> Study to Investigate Low-resource ASR according to age — Suyeon Yoon, Bowon Lee</li>
+        </ol>
+
+        <details class="more">
+          <summary>All publications &amp; patents</summary>
+          <h3 class="sub">Publications</h3>
+          <ol class="pubs">
+            <li><span class="pub-date">2023.03</span> <strong>[대한전자공학회]</strong> Multi-resolution Audio Feature Analysis for Speech Emotion Recognition — Jiyoung Seo, Suyeon Yoon, Taein Kim, Bowon Lee</li>
+            <li><span class="pub-date">2022.12</span> <strong>[DigiCon]</strong> Comparison of Speech-To-Text APIs for Korean of People With Autism — Suyeon Yoon, Bowon Lee</li>
+            <li><span class="pub-date">2022.07</span> <strong>[대한전자공학회]</strong> Data augmentation with a phase vocoder and comparison of speech recognition performance for elderly speakers — Suyeon Yoon, Taein Kim, Jonghwan Na, Bowon Lee</li>
+          </ol>
+          <h3 class="sub">Patents</h3>
+          <ul class="plain">
+            <li><span class="pub-date">2022.10</span> <strong>[Filed]</strong> Method and system for displaying real-time conversation — Bowon Lee, Jiyoung Seo, Suyeon Yoon, Donghyun Kim, Seunghoon Jung, Youngsun Lee</li>
+            <li><span class="pub-date">2022.05</span> <strong>[Granted]</strong> Method of expressing emotion recognition results with auditory signals in virtual reality — Suyeon Yoon, Bowon Lee</li>
+            <li><span class="pub-date">2022.04</span> <strong>[Granted]</strong> Method and system for providing personalized reviews — Suyeon Yoon, Bowon Lee</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="experience" class="section alt">
       <div class="container">
         <h2>Experience</h2>
 
@@ -127,28 +189,6 @@
       </div>
     </section>
 
-    <section id="publications" class="section alt">
-      <div class="container">
-        <h2>Publications &amp; Presentations</h2>
-        <ol class="pubs">
-          <li><span class="pub-date">2026.11</span> <strong>[대한기계학회]</strong> Bearing fault vibration analysis using a speech pre-trained model — Suyeon Yoon, Mingyu Lee, Ikjin Lee</li>
-          <li><span class="pub-date">2025.01</span> <strong>[NVIDIA GTC]</strong> Interactive Music with Multimodal Gen AI: Integrating Stories, Music, and Virtual Spaces — Suyeon Yoon, Kyungtae Kim</li>
-          <li><span class="pub-date">2023.07</span> <strong>[HCII]</strong> SpeechBalloon: A New Approach of Providing User Interface for Real-Time Generation of Meeting Notes — Donghyun Kim, Suyeon Yoon, Jiyoung Seo, Seunghoon Jung, Bowon Lee</li>
-          <li><span class="pub-date">2023.03</span> <strong>[대한전자공학회]</strong> Multi-resolution Audio Feature Analysis for Speech Emotion Recognition — Jiyoung Seo, Suyeon Yoon, Taein Kim, Bowon Lee</li>
-          <li><span class="pub-date">2022.12</span> <strong>[DigiCon]</strong> Comparison of Speech-To-Text APIs for Korean of People With Autism — Suyeon Yoon, Bowon Lee</li>
-          <li><span class="pub-date">2022.08</span> <strong>[INTERSPEECH 2022 YFRSW]</strong> Study to Investigate Low-resource ASR according to age — Suyeon Yoon, Bowon Lee</li>
-          <li><span class="pub-date">2022.07</span> <strong>[대한전자공학회]</strong> Data augmentation with a phase vocoder and comparison of speech recognition performance for elderly speakers — Suyeon Yoon, Taein Kim, Jonghwan Na, Bowon Lee</li>
-        </ol>
-
-        <h3 class="sub">Patents</h3>
-        <ul class="plain">
-          <li><span class="pub-date">2022.10</span> <strong>[Filed]</strong> Method and system for displaying real-time conversation — Bowon Lee, Jiyoung Seo, Suyeon Yoon, Donghyun Kim, Seunghoon Jung, Youngsun Lee</li>
-          <li><span class="pub-date">2022.05</span> <strong>[Granted]</strong> Method of expressing emotion recognition results with auditory signals in virtual reality — Suyeon Yoon, Bowon Lee</li>
-          <li><span class="pub-date">2022.04</span> <strong>[Granted]</strong> Method and system for providing personalized reviews — Suyeon Yoon, Bowon Lee</li>
-        </ul>
-      </div>
-    </section>
-
     <section id="awards" class="section">
       <div class="container">
         <h2>Awards</h2>
@@ -161,27 +201,23 @@
       </div>
     </section>
 
-    <section id="education" class="section alt">
+    <section id="skills" class="section alt">
       <div class="container">
-        <h2>Education</h2>
-        <article class="item">
-          <header>
-            <h3>Inha University <span class="role">B.S., Electronic Engineering</span></h3>
-            <p class="meta">Mar 2019 – Feb 2022 · GPA 4.1/4.5 (early graduate, 1 year ahead, for academic excellence)</p>
-          </header>
-        </article>
+        <h2>Skills</h2>
+        <div class="tags">
+          <span>Python</span><span>Machine / Deep Learning</span><span>Generative AI</span><span>Prompt Engineering</span><span>SQL</span>
+          <span>AWS</span><span>GCP</span><span>Git</span><span>API</span><span>Next.js</span><span>Supabase</span>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="section">
+    <section id="languages" class="section">
       <div class="container">
-        <h2>Skills &amp; Languages</h2>
-        <div class="tags">
-          <span>Python</span><span>Machine / Deep Learning</span><span>Generative AI</span><span>AWS</span><span>GCP</span>
-          <span>Git</span><span>API</span><span>Prompt Engineering</span><span>SQL</span><span>Next.js</span><span>Supabase</span>
-        </div>
+        <h2>Languages</h2>
         <ul class="plain">
-          <li><strong>Languages</strong> · IELTS 6.5 (Nov 16, 2024) · TOEIC Speaking AL (Mar 29, 2025) · 1 year 8 months abroad (Canada)</li>
+          <li><span class="pub-date">2024.11</span> <strong>IELTS</strong> 6.5</li>
+          <li><span class="pub-date">2025.03</span> <strong>TOEIC Speaking</strong> AL</li>
+          <li><span class="pub-date">Abroad</span> 1 year 8 months (Canada)</li>
         </ul>
       </div>
     </section>
@@ -189,8 +225,8 @@
     <section id="contact" class="section alt">
       <div class="container">
         <h2>Contact</h2>
-        <p>Open to new projects and collaborations.</p>
-        <p><a href="mailto:suyeonyoon2@gmail.com">suyeonyoon2@gmail.com</a></p>
+        <p>Open to research collaborations and project inquiries.</p>
+        <p><a href="mailto:suyeonyoon@kaist.ac.kr">suyeonyoon@kaist.ac.kr</a></p>
       </div>
     </section>
   </main>
@@ -198,6 +234,7 @@
   <footer class="footer">
     <div class="container">© 2026 Suyeon Yoon</div>
   </footer>
+
   <script>
   (function () {
     var root = document.documentElement;
