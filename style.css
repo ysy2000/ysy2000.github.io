@@ -117,6 +117,8 @@ a:hover { text-decoration: underline; }
 .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.4rem); margin: 0 0 18px; line-height: 1.15; letter-spacing: -.02em; }
 .hero-en { display: block; font-size: .45em; color: var(--hero-muted); font-weight: 500; margin-top: 8px; letter-spacing: 0; }
 .lead { font-size: 1.1rem; color: var(--hero-muted); max-width: 620px; margin: 0 0 32px; }
+.hero-mail { margin: -8px 0 28px; font-size: 15px; }
+.hero-mail a { color: #8fb0ff; }
 .hero-links { display: flex; gap: 12px; flex-wrap: wrap; }
 .btn {
   display: inline-block; padding: 11px 20px; border-radius: 6px;
