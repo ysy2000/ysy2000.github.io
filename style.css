@@ -13,8 +13,23 @@
   font-family: "Pretendard", "Noto Sans KR", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+/* Dark palette: applied when the user picks dark, or when the OS is dark and no choice is saved */
+:root[data-theme="dark"],
+:root:not([data-theme]) {
+  color-scheme: dark;
+}
+:root[data-theme="dark"] {
+  --bg: #0b0d13;
+  --surface: #12151d;
+  --text: #e6e9f0;
+  --muted: #9aa3b5;
+  --accent: #7fa3ff;
+  --accent-soft: #1a2339;
+  --border: #252a36;
+  --hero-bg: #070912;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #0b0d13;
     --surface: #12151d;
     --text: #e6e9f0;
@@ -56,6 +71,19 @@ a:hover { text-decoration: underline; }
 .nav-links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; }
 .nav-links a { color: var(--hero-muted); }
 .nav-links a:hover { color: #fff; text-decoration: none; }
+.nav-tools { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; padding: 0; cursor: pointer;
+  border-radius: 999px; border: 1px solid #2c3349;
+  background: transparent; color: var(--hero-muted);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.theme-toggle:hover { color: #fff; border-color: #4f5a78; background: rgba(255, 255, 255, .06); }
+.theme-toggle:focus-visible { outline: 2px solid #8fb0ff; outline-offset: 2px; }
+.theme-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle[data-mode="dark"] .icon-moon,
+.theme-toggle[data-mode="light"] .icon-sun { display: none; }
 
 /* Hero */
 .hero {

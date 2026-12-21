@@ -7,6 +7,7 @@
   <meta name="author" content="Suyeon Yoon">
   <meta name="description" content="Suyeon Yoon — AI Engineer. Generative AI, speech recognition, multimodal AI, and time-series forecasting.">
   <meta name="color-scheme" content="light dark">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
   <link rel="stylesheet" href="../style.css">
   <link rel="canonical" href="https://ysy2000.github.io/en/">
   <meta property="og:type" content="profile">
@@ -34,14 +35,20 @@
   <nav class="nav" aria-label="Main">
     <div class="container nav-inner">
       <a class="nav-brand" href="#top">Suyeon Yoon</a>
-      <div class="nav-links">
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#awards">Awards</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <a href="../">한국어</a>
+      <div class="nav-tools">
+        <div class="nav-links">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#awards">Awards</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a href="../">한국어</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </div>
     </div>
   </nav>
@@ -186,5 +193,29 @@
   <footer class="footer">
     <div class="container">© 2026 Suyeon Yoon</div>
   </footer>
+  <script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.querySelector('.theme-toggle');
+    function isDark() {
+      var saved = root.getAttribute('data-theme');
+      if (saved) return saved === 'dark';
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function render() {
+      var dark = isDark();
+      btn.dataset.mode = dark ? 'dark' : 'light';
+      btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      btn.title = dark ? 'Light mode' : 'Dark mode';
+    }
+    btn.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+    render();
+  })();
+  </script>
 </body>
 </html>
