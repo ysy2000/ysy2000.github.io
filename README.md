@@ -3,7 +3,7 @@
 Source of my personal homepage: **<https://ysy2000.github.io/>** (English: <https://ysy2000.github.io/en/>)
 
 I'm Suyeon Yoon (윤수연), an AI researcher. My work covers generative AI and multimodal models, speech and audio,
-and time-series forecasting. I studied at KAIST (M.S.) and previously worked as an AI engineer.
+and time-series forecasting. I entered the AX department at KAIST's M.S. program in 2026, and previously worked as an AI engineer.
 
 The site is plain HTML and CSS. There is no framework, no build step, and no Jekyll theme. GitHub Pages serves the
 files as they are.
